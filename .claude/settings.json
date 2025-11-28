@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allowedTools": [
+      "Read(**/*)",
+      "Edit(**/*.{ts,tsx,js,jsx,json,md,css})",
+      "Bash(npm:*)",
+      "Bash(npx:*)",
+      "Bash(git:*)",
+      "Bash(node:*)"
+    ],
+    "deniedTools": [
+      "Edit(.env*)",
+      "Bash(rm -rf:*)"
+    ]
+  }
+}
